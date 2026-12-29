@@ -1,24 +1,3 @@
----
-license: other
-task_categories:
-- tabular-classification
-- tabular-regression
-language:
-- en
-tags:
-- exoplanets
-- astronomy
-- nasa
-size_categories:
-- 1K<n<10K
-configs:
-- config_name: default
-  data_files:
-  - split: train
-    path: data/train.csv
-  - split: test
-    path: data/test.csv
----
 
 # Confirmed Exoplanets
 
@@ -56,6 +35,7 @@ Discovery method is imbalanced: Transit 4,803 rows, Radial Velocity 1,207, all o
 
 Run `scripts/build_dataset.py` after downloading a fresh `data/raw_pscomppars.csv` from the TAP query in `SOURCE.md`.
 
+Dataset: https://huggingface.co/datasets/AbhishekLang/confirmed-exoplanets
 Profile: https://huggingface.co/AbhishekLang
 GitHub: https://github.com/Abhisheklang
 Repository: https://github.com/Abhisheklang/confirmed-exoplanets
