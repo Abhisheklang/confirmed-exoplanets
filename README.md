@@ -58,3 +58,4 @@ Run `scripts/build_dataset.py` after downloading a fresh `data/raw_pscomppars.cs
 
 Profile: https://huggingface.co/AbhishekLang
 GitHub: https://github.com/Abhisheklang
+Repository: https://github.com/Abhisheklang/confirmed-exoplanets
