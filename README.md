@@ -36,3 +36,7 @@ Discovery method is imbalanced: Transit 4,803 rows, Radial Velocity 1,207, all o
 Run `scripts/build_dataset.py` after downloading a fresh `data/raw_pscomppars.csv` from the TAP query in `SOURCE.md`.
 
 Dataset: https://huggingface.co/datasets/AbhishekLang/confirmed-exoplanets
+
+## Contact
+
+AbhishekAI0202@gmail.com
